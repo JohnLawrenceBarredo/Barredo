@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAA Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login Modal (Always Visible Initially) -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <h2>Login</h2>
+            <input type="text" id="username" placeholder="Username/Email">
+            <input type="password" id="password" placeholder="Password">
+            <button id="login-button">Login</button>
+            <p id="login-error" class="error"></p>
+        </div>
+    </div>
+
+    <!-- Portfolio Content (Initially Hidden) -->
+    <div id="portfolio-container" style="display: none;">
+        <header>
+            <h1>My Portfolio</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#" id="logout-link">Logout</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="home">
+                <h2>Welcome!</h2>
+                <p>This is My Website</p>
+            </section>
+
+            <section id="about">
+                <h2>About Me</h2>
+                <p>Volleyball player</p>
+                <p>Music listener</p>
+            </section>
+
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="project">
+                    <h3>Project 1</h3>
+                    <p>Web Development</p>
+                </div>
+                <div class="project">
+                    <h3>Project 2</h3>
+                    <p>Game Development</p>
+                </div>
+                <div class="project">
+                    <h3>Project 3</h3>
+                    <p>Creating Calculator</p>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <p><strong>Name:</strong>John Lawrence T. Barredo</p>
+                <p><strong>Email:</strong>johnlawrence.barredo@csucc.edu.ph</p>
+                <p><strong>Contact Number:</strong>09923001399</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; My Portfolio</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
